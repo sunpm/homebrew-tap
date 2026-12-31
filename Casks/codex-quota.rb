@@ -1,9 +1,9 @@
 cask "codex-quota" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "0.44.1"
-  sha256 arm:   "2548aef0c8d1881b34d8ac83439cbc6447ff6937ba64dce89c082da58f23f6d3",
-         intel: "1c3130cbe33d2ffe18555b83b185a3d8c10f40320397631da66bfb224cf7ebb9"
+  version "0.44.2"
+  sha256 arm:   "3cd49bd59b816a2a586a0c9743940e99071cfc653779f075280a1c9d9abd64f1",
+         intel: "49b380d8f587cf0254f988e811e8e87e883741ce226e3496868bf7acba5c8292"
 
   url "https://github.com/sunpm/codex-quota/releases/download/v#{version}/CodexQuota-macOS-#{arch}.dmg"
   name "Codex Quota"
