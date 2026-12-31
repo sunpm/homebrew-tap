@@ -1,6 +1,6 @@
 cask "air75-signal" do
-  version "0.4.8"
-  sha256 "dfdb62a83de9c896bcce932b3d6f6ba3e4918a96bf0d8bb16e966a3920191ccc"
+  version "0.4.9"
+  sha256 "2825dee5f807e35c56265996bbd2b258e48e8ee25cbf8536d1ff6340e7add304"
 
   url "https://github.com/sunpm/air75-signal/releases/download/v#{version}/air75-macos-arm64.zip"
   name "Air75 Signal"
